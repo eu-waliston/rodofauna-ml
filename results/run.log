@@ -1,0 +1,10 @@
+[1/7] leitura e limpeza
+    {'n_raw_file_rows': 10328, 'n_cols': 20, 'n_duplicates_removed_by_id': 5164, 'n_dropped_missing_xy_date': 0, 'n_dropped_xy_outliers': 0, 'n_domestic_or_other': 742, 'n_wild': 4422, 'classe_counts': {'birds': 3009, 'reptiles': 690, 'mammals': 448, 'amphibians': 274, 'nao_identificado': 1}, 'n_raw': 5164, 'date_min': '2010-04-05', 'date_max': '2015-03-30'}
+    celula-mes: 17940 linhas, 299 celulas, positivos=0.171
+[2/7] EDA
+[3/7] classificacao binaria (hotspot)
+[4/7] classificacao multiclasse (grupo taxonomico)
+[5/7] regressao
+[6/7] Optuna (25 trials/problema, split spatial)
+[7/7] regularizacao / overfitting
+ok em 615s -> results/metrics/resultados.json

@@ -1,0 +1,128 @@
+{
+  "quality": {
+    "n_raw_file_rows": 10328,
+    "n_cols": 20,
+    "n_duplicates_removed_by_id": 5164,
+    "n_dropped_missing_xy_date": 0,
+    "n_dropped_xy_outliers": 0,
+    "n_domestic_or_other": 742,
+    "n_wild": 4422,
+    "classe_counts": {
+      "birds": 3009,
+      "reptiles": 690,
+      "mammals": 448,
+      "amphibians": 274,
+      "nao_identificado": 1
+    },
+    "n_raw": 5164,
+    "date_min": "2010-04-05",
+    "date_max": "2015-03-30"
+  },
+  "atributos_muito_vazios(>=50%)": [
+    "posicao",
+    "sexo"
+  ],
+  "descritivas_numericas": {
+    "x": {
+      "count": 4422.0,
+      "mean": 199824.18,
+      "std": 18856.58,
+      "min": 168694.0,
+      "25%": 183471.25,
+      "50%": 197849.0,
+      "75%": 217625.25,
+      "max": 228478.0
+    },
+    "y": {
+      "count": 4422.0,
+      "mean": 8261912.75,
+      "std": 17371.29,
+      "min": 8230610.0,
+      "25%": 8241139.0,
+      "50%": 8271545.5,
+      "75%": 8274590.75,
+      "max": 8282622.0
+    },
+    "year": {
+      "count": 4422.0,
+      "mean": 2012.29,
+      "std": 1.39,
+      "min": 2010.0,
+      "25%": 2011.0,
+      "50%": 2012.0,
+      "75%": 2013.0,
+      "max": 2015.0
+    },
+    "month": {
+      "count": 4422.0,
+      "mean": 5.92,
+      "std": 4.01,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 5.0,
+      "75%": 10.0,
+      "max": 12.0
+    },
+    "doy": {
+      "count": 4422.0,
+      "mean": 164.9,
+      "std": 122.44,
+      "min": 2.0,
+      "25%": 52.0,
+      "50%": 125.0,
+      "75%": 297.0,
+      "max": 364.0
+    },
+    "dow": {
+      "count": 4422.0,
+      "mean": 1.68,
+      "std": 1.51,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 4.0
+    }
+  },
+  "pares_correlacao_>0.9": [
+    [
+      "month",
+      "doy",
+      0.997
+    ]
+  ],
+  "n_celulas_corredor": 299,
+  "n_linhas_celula_mes": 17940,
+  "taxa_positivos_celula_mes": 0.1713489409141583,
+  "count_celula_mes_describe": {
+    "count": 17940.0,
+    "mean": 0.246,
+    "std": 0.664,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 0.0,
+    "max": 13.0
+  },
+  "distribuicao_classe": {
+    "birds": 3009,
+    "reptiles": 690,
+    "mammals": 448,
+    "amphibians": 274,
+    "nao_identificado": 1
+  },
+  "n_especies": 180,
+  "especies_com_<30_registros": 157,
+  "top10_especies": {
+    "volatinia_jacarina": 1221,
+    "nao_identificado": 1001,
+    "rhinella_sp": 190,
+    "athene_cunicularia": 114,
+    "amphisbaena_alba": 103,
+    "crotalus_durissus": 94,
+    "cerdocyon_thous": 79,
+    "crotophaga_ani": 63,
+    "didelphis_albiventris": 61,
+    "tyrannus_savana": 61
+  }
+}

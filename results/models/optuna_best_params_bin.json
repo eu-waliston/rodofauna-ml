@@ -1,0 +1,15 @@
+{
+  "task": "clf",
+  "hidden": [
+    16,
+    80
+  ],
+  "activation": "tanh",
+  "solver": "adam",
+  "lr": 0.0016749760520883845,
+  "alpha": 3.244834050809745e-05,
+  "batch_size": 64,
+  "max_epochs": 60,
+  "patience": 10,
+  "oversample": true
+}

@@ -1,0 +1,16 @@
+{
+  "task": "reg",
+  "hidden": [
+    96,
+    128
+  ],
+  "activation": "relu",
+  "solver": "sgd",
+  "lr": 0.07562555444800544,
+  "alpha": 0.009520788083667754,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 10,
+  "oversample": false,
+  "momentum": 0.51612466765601
+}

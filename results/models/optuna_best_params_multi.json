@@ -1,0 +1,15 @@
+{
+  "task": "clf",
+  "hidden": [
+    128,
+    96
+  ],
+  "activation": "relu",
+  "solver": "adam",
+  "lr": 0.0396760507705299,
+  "alpha": 0.0010129197956845735,
+  "batch_size": 128,
+  "max_epochs": 50,
+  "patience": 10,
+  "oversample": true
+}

@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.8
+optuna>=3.5
+openpyxl>=3.1   # apenas se a base vier em .xlsx
+requests>=2.31  # apenas para tools/download_rodofauna.py
+python-docx>=1.1  # apenas para gerar os documentos (tools/export_report.py, tools/build_code_doc.py)
